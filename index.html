@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EGIL — Light. Fast. Simple.</title>
+
+    <!-- Menghubungkan font dari Google Fonts (mirip Montserrat di Figma) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Frame: NavBar -->
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="#" class="logo">
+          <img src="assets/logo-roar.svg" alt="Roar Bikes Logo" />
+        </a>
+
+        <nav class="nav-links">
+          <a href="#bjorn">BJORN</a>
+          <a href="#egil">EGIL</a>
+          <a href="#gunnar">GUNNAR</a>
+          <a href="#accessories">ACCESSORIES</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#login" class="login-link">LOGIN</a>
+          <button class="icon-btn" aria-label="Search">
+            <img src="assets/icon-search.svg" alt="" />
+          </button>
+          <button class="icon-btn" aria-label="Cart">
+            <img src="assets/icon-cart.svg" alt="" />
+          </button>
+          <!-- Tombol menu khusus HP -->
+          <button class="menu-toggle" aria-label="Toggle Menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Frame: Hero_Egil -->
+    <main>
+      <section class="hero" id="egil">
+        <div class="container hero-inner">
+          <!-- Tumpukan Teks & Gambar -->
+          <div class="hero-stage">
+            <div class="hero-text">
+              <h1 class="hero-title">EGIL</h1>
+              <p class="hero-subtitle">Light. Fast. Simple.</p>
+            </div>
+
+            <img
+              src="assets/bike-egil.png"
+              alt="EGIL Black Road Bike"
+              class="hero-bike"
+            />
+          </div>
+
+          <!-- Frame: CTA_Buttons -->
+          <div class="cta-buttons">
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+            <a href="#" class="btn btn-secondary">See Product</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Frame: Section_Bjorn -->
+      <section class="product-section" id="bjorn">
+        <div class="container product-inner">
+          <div class="product-header">
+            <h2 class="product-title">BJORN</h2>
+            <p class="product-subtitle">Strong. Compact. Reliable.</p>
+          </div>
+
+          <img
+            src="assets/bike-bjorn.png"
+            alt="BJORN Bike"
+            class="product-bike"
+          />
+
+          <div class="cta-buttons">
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+            <a href="#" class="btn btn-secondary-dark">See Product</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Frame: Section_Gunnar -->
+      <section class="product-section" id="gunnar">
+        <div class="container product-inner">
+          <div class="product-header">
+            <h2 class="product-title">GUNNAR</h2>
+            <p class="product-subtitle">Solid. Tough. Extreme.</p>
+          </div>
+
+          <img
+            src="assets/bike-gunnar.png"
+            alt="GUNNAR Bike"
+            class="product-bike"
+          />
+
+          <div class="cta-buttons">
+            <a href="#" class="btn btn-primary">Add to Cart</a>
+            <a href="#" class="btn btn-secondary-dark">See Product</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Frame: Section_Carousel + Footer di atasnya -->
+      <section class="carousel-section" id="accessories">
+        <img
+          src="assets/carousel-1.jpg"
+          alt="Cyclist riding at sunset"
+          class="carousel-img"
+        />
+
+        <button class="carousel-arrow left" aria-label="Previous slide">
+          ←
+        </button>
+        <button class="carousel-arrow right" aria-label="Next slide">→</button>
+
+        <!-- Footer sekarang berada di dalam Carousel -->
+        <footer class="footer">
+          <div class="container footer-inner">
+            <a href="#">Where To Find Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Get Newsletter</a>
+            <a href="#">Locations</a>
+          </div>
+        </footer>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
